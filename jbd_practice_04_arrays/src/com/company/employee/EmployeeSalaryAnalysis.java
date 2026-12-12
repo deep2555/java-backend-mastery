@@ -11,22 +11,21 @@ public class EmployeeSalaryAnalysis {
 		int highestIndex = 0;
 
 		for (int i = 1; i < salary.length; i++) {
-			
-			//compare and set the value
-			if(salary[i] > highestSalary) {
+
+			// compare and set the value
+			if (salary[i] > highestSalary) {
 				highestSalary = salary[i];
 				highestIndex = i;
 			}
-			if(salary[i] < lowestSalary) {
+			if (salary[i] < lowestSalary) {
 				lowestSalary = salary[i];
 			}
-			
+
 		}
-		
-		System.out.println("highest salary is : "+ highestSalary);
-		System.out.println("lowest salary is: "+ lowestSalary);
-		System.out.println("highest index is: "+ highestIndex);
-		
+
+		System.out.println("highest salary is : " + highestSalary);
+		System.out.println("lowest salary is: " + lowestSalary);
+		System.out.println("highest index is: " + highestIndex);
 
 	}
 }
