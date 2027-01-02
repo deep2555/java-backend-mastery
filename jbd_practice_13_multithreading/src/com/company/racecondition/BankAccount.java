@@ -3,7 +3,9 @@ package com.company.racecondition;
 public class BankAccount {
 
 	private String accountNumber;
-	private double balance;
+	// private double balance;   normal case 
+	// with volatile 
+	private volatile double  balance;
 	
 	public BankAccount(String accountNumber) {
 		super();
